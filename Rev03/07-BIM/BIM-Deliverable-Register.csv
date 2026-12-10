@@ -1,0 +1,8 @@
+ID,Deliverable,Format,Status
+TIM1000-BIM-001,Coordination model,glTF+JSON,AVAILABLE PROXY
+TIM1000-BIM-002,Equipment object schedule,CSV,AVAILABLE
+TIM1000-BIM-003,Federated detailed model,Native CAD,TO EXECUTE
+TIM1000-BIM-004,IFC exchange model,IFC4 or IFC4.3,TO EXECUTE IF SUPPORTED
+TIM1000-BIM-005,Mechanical solid exchange,STEP,TO EXECUTE IF SUPPORTED
+TIM1000-BIM-006,Clash and clearance report,CSV/PDF,TO EXECUTE
+TIM1000-BIM-007,3D derived drawing coordination check,CSV/PDF,TO EXECUTE

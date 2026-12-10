@@ -1,0 +1,49 @@
+Logical_ID,Tag_and_function,Type,Terminal_group,Use
+DI-00,SR-101 safety healthy,DI,X5,Assigned
+DI-01,PSH-101 HP healthy,DI,X5,Assigned
+DI-02,PSL-101 LP status,DI,X5,Assigned
+DI-03,CP-101D oil monitor healthy,DI,X5,Assigned
+DI-04,LS-101 above low,DI,X5,Assigned
+DI-05,LS-102 high,DI,X5,Assigned
+DI-06,FS-101 flow,DI,X5,Assigned
+DI-07,BS-101 bin full,DI,X5,Assigned
+DI-08,OL-101 compressor healthy,DI,X5,Assigned
+DI-09,OL-102 fan healthy,DI,X5,Assigned
+DI-10,OL-103 pump healthy,DI,X5,Assigned
+DI-11,OL-104 cutter healthy,DI,X5,Assigned
+DI-12,PB-101 start,DI,X5,Assigned
+DI-13,PB-102 stop,DI,X5,Assigned
+DI-14,PB-103 process reset,DI,X5,Assigned
+DI-15,KM-104 cutter feedback,DI,X5,Assigned
+DI-16,KM-101 compressor feedback,DI,X5,Assigned
+DI-17,KM-102 fan feedback,DI,X5,Assigned
+DI-18,KM-103 pump feedback,DI,X5,Assigned
+DI-19,CP-101A motor protection healthy,DI,X5,Assigned
+DI-20,SR-101 reset/EDM diagnostic,DI,X5,Assigned
+DI-21,SPARE,DI,X5,Spare
+DI-22,SPARE,DI,X5,Spare
+DI-23,SPARE,DI,X5,Spare
+DO-00,KM-101 compressor request,DO,X6,Assigned
+DO-01,KM-102 fan request,DO,X6,Assigned
+DO-02,KM-103 pump request,DO,X6,Assigned
+DO-03,KM-104 cutter request,DO,X6,Assigned
+DO-04,SV-101 liquid request,DO,X6,Assigned
+DO-05,HG-101 harvest subsystem request,DO,X6,Assigned
+DO-06,WV-101 makeup request,DO,X6,Assigned
+DO-07,HL-101 run,DO,X6,Assigned
+DO-08,HL-102 fault,DO,X6,Assigned
+DO-09,HL-103 standby,DO,X6,Assigned
+DO-10,SPARE,DO,X6,Spare
+DO-11,SPARE,DO,X6,Spare
+DO-12,SPARE,DO,X6,Spare
+DO-13,SPARE,DO,X6,Spare
+DO-14,SPARE,DO,X6,Spare
+DO-15,SPARE,DO,X6,Spare
+AI-00,TT-101 evaporator temp,AI,X8,Assigned
+AI-01,TT-102 discharge temp,AI,X8,Assigned
+AI-02,PT-101 discharge pressure,AI,X8,Assigned
+AI-03,PT-102 suction pressure,AI,X8,Assigned
+AI-04,SPARE,AI,X8,Spare
+AI-05,SPARE,AI,X8,Spare
+AI-06,SPARE,AI,X8,Spare
+AI-07,SPARE,AI,X8,Spare

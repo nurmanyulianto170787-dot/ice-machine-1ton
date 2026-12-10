@@ -1,0 +1,84 @@
+Tag,Discipline,Item,Brand,Model or family,Qty,Unit,Status,Selection note
+EV-101,ME,Tube evaporator,ReBith design / certified vessel fabricator,TIM1000-EV-26,1,set,CUSTOM,26 tubes ID32 L1200; approved pressure design required
+CT-101,ME,Cutter and guard,ReBith design / specialist fabricator,TIM1000-CT-01,1,set,CUSTOM,Food contact SS304; risk and torque review
+M-104,ME,Cutter gearmotor,SEW-EURODRIVE,R series / DRN motor 0.37 kW,1,set,FAMILY,Ratio and torque by cutter design
+TK-101,ME,Water tank,Local SS fabricator,TIM1000-TK-01,1,set,CUSTOM,SS304 sanitary; balance review
+CH-101,ME,Discharge chute,Local SS fabricator,TIM1000-CH-01,1,set,CUSTOM,SS304 sanitary
+FR-101,ME,Frame and supports,Local steel fabricator,SHS50x50x3 concept,1,set,CUSTOM,Structural check and revised GA
+ME-01,ME,Fasteners,Bossard,A2-70 stainless / structural grade by joint,1,lot,FAMILY,Separate food contact fasteners
+ME-02,ME,Primer/topcoat,Jotun,Jotamastic / Hardtop family,1,lot,FAMILY,Non food contact surfaces only
+CP-101,RF,Compressor,BITZER,4EES-4Y-40S,1,unit,CANDIDATE,Motor version and OEM selection
+CP-101A,RF,Motor protection,BITZER,SE-B3,1,unit,CANDIDATE,Included factory delivery
+CP-101B,RF,Oil,BITZER,BSE32,1,fill,CANDIDATE,Factory 2 L; no duplicate charge
+CP-101C,RF,Crankcase heater,BITZER,OEM PTC 0-120 W,1,unit,FAMILY,Voltage and order number
+CP-101D,RF,Oil level monitor,BITZER,OLC-K1,1,unit,CANDIDATE,Confirm compressor option and electrical compatibility
+CP-101E,RF,Discharge temperature sensor,BITZER,OEM accessory,1,unit,FAMILY,Confirm sensor and protection controller
+CP-101F,RF,Suction/discharge shutoffs and dampers,BITZER,Factory set,1,set,CANDIDATE,Included delivery
+CD-101,RF,Air cooled condenser,LU-VE,SHVN series,1,set,FAMILY,20 kW at 10 K; actual OEM model/footprint pending
+FN-101,RF,Condenser fan and guard,ebm-papst,Axial OEM-selected,1,set,FAMILY,Count and supply per condenser; no duplicate
+RC-101,RF,Liquid receiver,HENRY Technologies,Horizontal receiver series,1,unit,FAMILY,Inventory/volume/PS/approval
+AC-101,RF,Suction accumulator,HENRY Technologies,Vertical accumulator series,1,unit,FAMILY,Harvest liquid inventory and oil return
+OS-101,RF,Oil separator,HENRY Technologies,Helical separator family,1,unit,FAMILY,Need and return method OEM review
+FD-101,RF,Liquid filter drier,Danfoss,DML 164S 023Z5067,1,unit,CANDIDATE,18.7 kW nominal R404A; verify pressure drop
+SG-101,RF,Sight glass,Danfoss,SGN 12s 014-0183,1,unit,CANDIDATE,1/2 inch; verify design pressure
+SV-101,RF,Liquid solenoid,Danfoss,EVR NC family,1,unit,FAMILY,Size and MOPD at DC coil
+XV-101,RF,Expansion valve,Danfoss,TE 5 R404A externally equalized,1,set,FAMILY,Element/orifice/body selected together
+HG-101,RF,Harvest solenoid,Danfoss,EVR hot gas service family,1,unit,FAMILY,Confirm temperature/MOPD/differential
+HG-102,RF,Harvest pressure control,Danfoss,KVP/KVL functional selection,1,set,HOLD,Topology and regulator function require OEM approval
+CV-101,RF,Check valve,Danfoss,NRV/NRVH,1,set,FAMILY,Quantity and size per approved P&ID
+ST-101,RF,Strainer,Danfoss,FIA or compatible refrigerant family,1,set,FAMILY,Mesh and pressure drop
+PSH-101,RF,High pressure cutout,Danfoss,KP 5 manual reset family,1,unit,FAMILY,Code and range from safety design
+PSL-101,RF,Low pressure cutout,Danfoss,KP 1 family,1,unit,FAMILY,Code and reset behavior
+PT-101,RF,High pressure transmitter,Danfoss,AKS 33 current output family,1,unit,FAMILY,Select 4-20 mA variant and range
+PT-102,RF,Low pressure transmitter,Danfoss,AKS 33 current output family,1,unit,FAMILY,Select range
+PI-101,RF,Discharge gauge,WIKA,213.53 family,1,unit,FAMILY,Range per design
+PI-102,RF,Suction gauge,WIKA,213.53 family,1,unit,FAMILY,Range per design
+PI-103,RF,Receiver gauge,WIKA,213.53 family,1,unit,FAMILY,Range per design
+PSV-101,RF,Pressure relief,HENRY Technologies,Certified relief valve family,1,set,HOLD,Capacity/setpoint/quantity and safe discharge by engineer
+RF-ACC,RF,Service ports and valves,Danfoss,GBC and compatible service fittings,1,lot,FAMILY,Size and quantity per P&ID
+RF-TUBE,RF,ACR tube and fittings,Mueller Industries,Streamline ACR,1,lot,FAMILY,Approved diameter/wall/length takeoff
+RF-INS,RF,Insulation,Armacell,AF/ArmaFlex,1,lot,FAMILY,Thickness condensation calculation
+RF-FLEX,RF,Vibration absorber,Sporlan,Vibration eliminator family,1,set,FAMILY,Review requirement and rating
+RF-BRAZE,RF,Brazing alloy,Harris,Stay-Silv family,1,lot,FAMILY,Joint material and approved procedure
+RF-GAS,RF,Refrigerant,Chemours,Freon R404A,1,lot,FAMILY,Legal/supply and charge mass verification
+WP-101,WT,Water pump,Grundfos,CM3-2 A-R-I-E-AQQE 96961023,1,unit,CANDIDATE,0.46 kW; curve and hygiene review
+WD-101,WT,Distributor,Local SS fabricator,TIM1000-WD-01,1,set,CUSTOM,SS304 sanitary
+WV-101,WT,Makeup valve,Burkert,Type 6213 family,1,unit,FAMILY,24 VDC potable approval and flow
+LS-101,WT,Low level switch,Endress+Hauser,Liquiphant FTL31 family,1,unit,FAMILY,Connection and supply
+LS-102,WT,High level switch,Endress+Hauser,Liquiphant FTL31 family,1,unit,FAMILY,Connection and supply
+FS-101,WT,Flow proof,ifm,SI series,1,unit,FAMILY,Food suitability and switch output
+WT-PIPE,WT,Water piping and fitting,Alfa Laval,Sanitary tube and clamp family,1,lot,FAMILY,DN and quantity takeoff
+DV-101,WT,Drain valve,Alfa Laval,LKB sanitary butterfly family,1,unit,FAMILY,Size
+WT-BFP,WT,Backflow/air gap,Watts,Approved backflow family,1,set,HOLD,Local potable code selection
+WT-STR,WT,Water inlet strainer,Alfa Laval,Sanitary strainer family,1,unit,FAMILY,Size and cleaning access
+PLC-101,EL,PLC,Schneider Electric,TM221CE40T,1,unit,CANDIDATE,24 DI/16 PNP DO
+AI-101,EL,Analog module,Schneider Electric,TM3AI4,1,unit,CANDIDATE,4 current/voltage AI
+HMI-101,EL,HMI,Schneider Electric,HMIST6400,1,unit,CANDIDATE,7 inch 24 VDC
+PS-101,EL,Power supply,Schneider Electric,ABL8RPS24100,1,unit,CANDIDATE,24 VDC 10 A; load check
+SR-101,EL,Safety relay,Schneider Electric,XPSUAF13AP,1,unit,CANDIDATE,Safety architecture validation required
+PN-101,EL,Enclosure,Schneider Electric,Spacial S3D / CRN family,1,unit,FAMILY,800H x600W x300D target; IP/thermal
+Q0,EL,Main isolator,Schneider Electric,TeSys Vario family,1,unit,FAMILY,Rating and handle/lockout
+QF0,EL,Main protection,Schneider Electric,Acti9 / ComPacT family,1,unit,HOLD,Fault and coordination study
+QF101,EL,Compressor motor protection,Schneider Electric,TeSys GV2/GV3 family,1,unit,HOLD,OEM MCA/LRA and coordination
+QF102-104,EL,Other motor protection,Schneider Electric,TeSys GV2 family,3,unit,HOLD,Motor FLA and fault study
+KM-101,EL,Compressor contactor,Schneider Electric,LC1D18BD,1,unit,CANDIDATE,18 A AC3; compressor duty validation
+KM-102-104,EL,Motor contactor,Schneider Electric,LC1D09BD family,3,unit,FAMILY,Fan count and rating
+KS-101,EL,Safety contactors,Schneider Electric,TeSys Deca mirror contact family,1,set,HOLD,Quantity determined by PLr architecture
+QF-AUX,EL,Auxiliary protection,Schneider Electric,Acti9 family,1,set,FAMILY,PSU/branch protection
+ES-101,EL,Emergency stop,Schneider Electric,Harmony XB5 latching dual NC family,1,set,FAMILY,Reset and safety architecture
+GS-101,EL,Guard interlock,Schneider Electric,Preventa XCS family,1,set,FAMILY,Guard locking requirement by risk assessment
+PB-101-103,EL,Start stop reset,Schneider Electric,Harmony XB5 family,3,unit,FAMILY,Color and contact configuration
+HL-101-103,EL,Pilot lamps,Schneider Electric,Harmony XB5 24 VDC,3,unit,FAMILY,Green red amber
+RY-101,EL,Interface relays,Schneider Electric,Harmony RXM family,1,lot,FAMILY,24 VDC coil and suppression; output schedule
+TT-101,EL,Evaporator temperature,WIKA,TR series + T32 transmitter,1,set,FAMILY,Pt100 and 4-20 mA; hygienic mounting
+TT-102,EL,Discharge temperature,WIKA,TR series + T32 transmitter,1,set,FAMILY,Temperature rating; separate OEM protection
+BS-101,EL,Bin full sensor,ifm,O5 photoelectric family,1,unit,FAMILY,Ice detection condensation test
+X0-X9,EL,Terminal blocks,Weidmuller,A-series feed through/PE/fuse,1,lot,FAMILY,Terminal schedule and bridges
+EL-DUCT,EL,Wiring duct and DIN rail,Schneider Electric,Panel accessories family,1,lot,FAMILY,Layout takeoff
+EL-CAB,EL,Power/control cable,Supreme Cable,NYY/NYAF or approved flex family,1,lot,FAMILY,Current/derating/flex and length
+EL-ANALOG,EL,Shielded signal cable,LAPP,UNITRONIC family,1,lot,FAMILY,Signal/EMC specification
+EL-GLAND,EL,Cable gland,LAPP,SKINTOP family,1,lot,FAMILY,Diameter and IP
+EL-FERR,EL,Ferrules and labels,Weidmuller,Wire end ferrules / MultiMark,1,lot,FAMILY,Terminal takeoff
+EL-NET,EL,Industrial Ethernet,Schneider Electric,ConneXium / Cat5e industrial,1,set,FAMILY,PLC-HMI connection
+EL-PE,EL,PE and bonding,Weidmuller,PE terminals / bonding accessories,1,lot,FAMILY,Continuity test
+EL-VENT,EL,Panel cooling,Schneider Electric,ClimaSys family,1,set,HOLD,Thermal and condensation study

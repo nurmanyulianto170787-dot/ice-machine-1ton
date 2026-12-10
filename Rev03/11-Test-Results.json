@@ -1,0 +1,309 @@
+{
+  "scope": "Offline deterministic behavior and dataset checks; no real PLC, thermal transient solver or physical tests",
+  "results": [
+    {
+      "id": "T01",
+      "status": "PASS",
+      "detail": {
+        "cycles": 55,
+        "netKg": 1033.1961471347718
+      }
+    },
+    {
+      "id": "T02",
+      "status": "PASS",
+      "detail": {
+        "usableKW": 13.88151,
+        "duty": 9.550150490241027
+      }
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "detail": {
+        "usableKW": 10.9125,
+        "duty": 9.550150490241027
+      }
+    },
+    {
+      "id": "T04",
+      "status": "PASS",
+      "detail": {
+        "condenserKW": 26.133,
+        "screeningOnly": true
+      }
+    },
+    {
+      "id": "T05",
+      "status": "PASS",
+      "detail": {
+        "reserveL": 18.72591105962161
+      }
+    },
+    {
+      "id": "T06",
+      "status": "PASS",
+      "detail": "Mutually exclusive simulated demands"
+    },
+    {
+      "id": "F01",
+      "status": "PASS",
+      "detail": "{\"safety\":false}"
+    },
+    {
+      "id": "R01",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N01",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F02",
+      "status": "PASS",
+      "detail": "{\"hp\":true}"
+    },
+    {
+      "id": "R02",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N02",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F03",
+      "status": "PASS",
+      "detail": "{\"lp\":true}"
+    },
+    {
+      "id": "R03",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N03",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F04",
+      "status": "PASS",
+      "detail": "{\"oil\":true}"
+    },
+    {
+      "id": "R04",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N04",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F05",
+      "status": "PASS",
+      "detail": "{\"motor\":true}"
+    },
+    {
+      "id": "R05",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N05",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F06",
+      "status": "PASS",
+      "detail": "{\"flow\":false}"
+    },
+    {
+      "id": "R06",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N06",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F07",
+      "status": "PASS",
+      "detail": "{\"low\":true}"
+    },
+    {
+      "id": "R07",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N07",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F08",
+      "status": "PASS",
+      "detail": "{\"sensorBad\":true}"
+    },
+    {
+      "id": "R08",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N08",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F09",
+      "status": "PASS",
+      "detail": "{\"conflict\":true}"
+    },
+    {
+      "id": "R09",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N09",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F10",
+      "status": "PASS",
+      "detail": "{\"jam\":true}"
+    },
+    {
+      "id": "R10",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N10",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F11",
+      "status": "PASS",
+      "detail": "{\"refrigerantAlarm\":true}"
+    },
+    {
+      "id": "R11",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N11",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "F12",
+      "status": "PASS",
+      "detail": "{\"carryover\":true}"
+    },
+    {
+      "id": "R12",
+      "status": "PASS",
+      "detail": "Reset blocked while fault persists"
+    },
+    {
+      "id": "N12",
+      "status": "PASS",
+      "detail": "Cleared reset does not restart"
+    },
+    {
+      "id": "T07",
+      "status": "PASS",
+      "detail": "No restart after power return"
+    },
+    {
+      "id": "T08",
+      "status": "PASS",
+      "detail": "Bin full recovery idle"
+    },
+    {
+      "id": "T09",
+      "status": "PASS",
+      "detail": "Start readiness interlock"
+    },
+    {
+      "id": "T10",
+      "status": "PASS",
+      "detail": "24V model budget"
+    },
+    {
+      "id": "T11",
+      "status": "PASS",
+      "detail": "Virtual cutter torque/jam criterion"
+    },
+    {
+      "id": "T12",
+      "status": "PASS",
+      "detail": "Makeup capacity exceeds hourly mean demand"
+    },
+    {
+      "id": "T13",
+      "status": "PASS",
+      "detail": "Power loss does not clear latched fault"
+    },
+    {
+      "id": "T14",
+      "status": "PASS",
+      "detail": "Deliberate reset after power return"
+    },
+    {
+      "id": "D01",
+      "status": "PASS",
+      "detail": "87 equipment rows; unique tags and SIM IDs"
+    },
+    {
+      "id": "D02",
+      "status": "PASS",
+      "detail": "Envelope bounding-box test"
+    },
+    {
+      "id": "D03",
+      "status": "PASS",
+      "detail": "48 unique logical I/O"
+    },
+    {
+      "id": "D04",
+      "status": "PASS",
+      "detail": "RAB 395840250"
+    },
+    {
+      "id": "D05",
+      "status": "PASS",
+      "detail": "24 drawing inputs"
+    },
+    {
+      "id": "D06",
+      "status": "PASS",
+      "detail": "Cost refrigerant and compressor consistency"
+    },
+    {
+      "id": "D07",
+      "status": "PASS",
+      "detail": "A2 three-view bounding boxes"
+    },
+    {
+      "id": "D08",
+      "status": "PASS",
+      "detail": "Frame stock takeoff 33m"
+    }
+  ]
+}

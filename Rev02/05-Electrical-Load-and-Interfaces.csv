@@ -1,0 +1,6 @@
+Tag,Load,Supply,Known_catalogue,Design_interface,Release_status
+CP-101,Compressor,400V 3ph,6.9kW max input / 12.2A max operating / 53.5A start,Independent OEM protection and branch starter,HOLD OEM selection
+CD-101,Four condenser fans,Vendor confirm,720W aggregate catalogue,Separate fan group protection and feedback,HOLD actual fan voltage/current
+WP-101,Water pump,400V 3ph,0.46kW P2,Motor branch starter,HOLD FLA
+M-104,Cutter gearmotor,Vendor confirm,0.37kW class,Guarded safety-controlled branch,HOLD torque/FLA
+PS-101,Control PSU,Vendor confirm,24VDC 10A candidate,Protected control distribution,HOLD load/temperature

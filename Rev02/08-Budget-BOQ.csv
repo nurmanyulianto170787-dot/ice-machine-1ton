@@ -1,0 +1,15 @@
+Kode,Paket,Uraian pekerjaan,Satuan,Volume,Harga tenaga/jasa satuan,Jumlah,Price_basis
+A01,A,Fabrikasi dan finishing rangka,OH,8,350000,2800000,Internal budget allowance - not quote
+A02,A,Perakitan mekanikal dan mounting,OH,6,350000,2100000,Internal budget allowance - not quote
+B01,B,Instalasi refrigerasi,OH,8,450000,3600000,Internal budget allowance - not quote
+B02,B,Consumable brazing dan nitrogen untuk pengujian,lot,1,1800000,1800000,Internal budget allowance - not quote
+C01,C,Instalasi sirkulasi dan drain,OH,4,350000,1400000,Internal budget allowance - not quote
+D01,D,Perakitan panel dan wiring,OH,8,400000,3200000,Internal budget allowance - not quote
+D02,D,Integrasi PLC dan HMI,OH,5,650000,3250000,Internal budget allowance - not quote
+E01,E,Engineering dan drafting,OH,10,500000,5000000,Internal budget allowance - not quote
+E02,E,Inspeksi dan FAT,OH,4,500000,2000000,Internal budget allowance - not quote
+E03,E,Instalasi dan SAT,OH,6,450000,2700000,Internal budget allowance - not quote
+E04,E,Transportasi lokal dan handling,lot,1,3500000,3500000,Internal budget allowance - not quote
+E05,E,Dokumentasi dan pelatihan operator,lot,1,1500000,1500000,Internal budget allowance - not quote
+E06,E,OEM design review and qualified safety verification,lot,1,12000000,12000000,Internal budget allowance - not quote
+E07,E,Hygiene and extended capacity test allowance,lot,1,6500000,6500000,Internal budget allowance - not quote

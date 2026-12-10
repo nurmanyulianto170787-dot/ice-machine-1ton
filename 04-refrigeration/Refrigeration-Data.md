@@ -1,0 +1,7 @@
+# Refrigeration Data — TIM1000-RD-001
+Rev.00 | CASE STUDY — NOT FOR CONSTRUCTION
+Flow: CP-101 → CD-101 → RC-101 → FD-101 → SG-101 → SV-101 → XV-101 → EV-101 → AC-101 → CP-101. Harvest branch: discharge header → HG-101 → evaporator, subject to OEM approval of condensate return, differential pressure and liquid protection. Diagram is functional and not an executable field piping plan.
+Tags/BOM: CP-101 R01; CD-101 R02; RC-101 R03; AC-101 R04; FD-101 R05; SG-101 R06; SV-101 R07; XV-101 R08; HG-101 R09; PSV assembly R10; pipe R11; insulation R12; R449A R13; service accessories R14; PI-101 discharge / PI-102 suction / PI-103 receiver R15; PSH-101 PSL-101 oil protection R16.
+Line List sizes are drawing routing envelopes only; not approved tube sizes. Verify mass flow, velocity, pressure drop, oil return, equivalent length, material thickness, pressure and temperature rating. Relief devices and trapped liquid protection require engineering sizing and safe discharge routing. No isolation arrangement may defeat protection.
+Instrument mapping: TT-101 evaporator, TT-102 discharge, PSH/PSL independent hardwired protection; monitor status via isolated auxiliary contacts where available. Controller does not replace mechanical pressure relief.
+For drafting: show service ports, flow arrows, instrument taps, insulation and pipe supports. Use generic connection labels rather than inventing OEM nozzle threads or certified vessel dimensions.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="white"/>
+<g fill="none" stroke="black" stroke-width=".35">
+<rect x="20" y="10" width="390" height="277" stroke-width=".7"/>
+<rect x="230" y="232" width="180" height="55"/>
+<path d="M230 244H410 M230 256H410 M230 268H410 M230 278H410 M350 232V244 M350 244V256 M290 256V268 M350 256V278 M270 268V278 M310 268V278 M370 268V287 M390 278V287"/>
+</g>
+<g font-family="Arial,sans-serif" fill="black" font-size="2.5">
+<text x="232" y="236">ORGANIZATION</text><text x="232" y="242" font-size="4">ReBith Studio</text><text x="352" y="236">PROJECT</text><text x="352" y="242" font-size="3.5">TIM-1000</text>
+<text x="232" y="248">DRAWING TITLE</text><text x="232" y="254" font-size="3.5">GENERAL ARRANGEMENT</text><text x="352" y="248">STATUS</text><text x="352" y="254">CASE STUDY / NOT FOR CONSTRUCTION</text>
+<text x="232" y="260">DRAWN BY</text><text x="232" y="266">N. YULIANTO</text><text x="292" y="260">CHECKED BY</text><text x="352" y="260">APPROVED BY</text>
+<text x="232" y="272">SCALE</text><text x="232" y="276">1:10</text><text x="272" y="272">UNIT</text><text x="272" y="276">mm</text><text x="312" y="272">SIZE</text><text x="312" y="276">A3</text>
+<text x="232" y="281">DRAWING NUMBER</text><text x="232" y="285" font-size="3.5">TIM1000-GA-001</text><text x="372" y="281">REV.</text><text x="372" y="285">00</text><text x="392" y="281">SHEET</text><text x="392" y="285">1/1</text>
+</g></svg>

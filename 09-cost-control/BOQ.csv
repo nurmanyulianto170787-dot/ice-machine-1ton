@@ -1,0 +1,13 @@
+Kode,Paket,Uraian pekerjaan,Satuan,Volume,Harga tenaga/jasa satuan
+A01,A,Fabrikasi dan finishing rangka,OH,8,350000
+A02,A,Perakitan mekanikal dan mounting,OH,6,350000
+B01,B,Instalasi refrigerasi,OH,8,450000
+B02,B,Consumable brazing dan nitrogen untuk pengujian,lot,1,1800000
+C01,C,Instalasi sirkulasi dan drain,OH,4,350000
+D01,D,Perakitan panel dan wiring,OH,8,400000
+D02,D,Integrasi PLC dan HMI,OH,5,650000
+E01,E,Engineering dan drafting,OH,10,500000
+E02,E,Inspeksi dan FAT,OH,4,500000
+E03,E,Instalasi dan SAT,OH,6,450000
+E04,E,Transportasi lokal dan handling,lot,1,3500000
+E05,E,Dokumentasi dan pelatihan operator,lot,1,1500000

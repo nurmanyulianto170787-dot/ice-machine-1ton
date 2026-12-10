@@ -1,0 +1,11 @@
+Event,Detection,Process_response,Reset,Independent_safety_requirement
+Emergency stop,Hardwired safety,Remove hazardous energy and inhibit restart,Manual safety reset,Validate risk assessment and stop category
+Guard open,Hardwired safety,Inhibit hazardous cutter motion,Manual reset where required,Validate access and guard locking
+HP fault,Independent protection,Inhibit compressor and harvest requests,OEM/manual,Independent HP safety
+Motor or oil fault,OEM protection,Inhibit compressor process requests,Manual after investigation,Independent OEM protection
+Low tank level,LS-101,Inhibit freezing and pump until safe recovery,Controlled process recovery,No safety override
+Lost flow,FS-101,Abort freeze request and enter fault,Manual after restoration,Verify flow proof timing
+Bin full,BS-101,Prevent next cycle,Clear bin and deliberate restart,No bypass guard
+Sensor invalid,AI diagnostics,Abort relevant process request and alarm,Manual after correction,Independent protective limits remain effective
+Power return,Startup,Idle and inhibit automatic restart,Manual start,Validate de-energized state
+Valve conflict,Logical demand,Reject both conflicting requests and latch fault,Manual after cause resolved,OEM harvest subsystem validation

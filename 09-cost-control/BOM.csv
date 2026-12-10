@@ -1,0 +1,47 @@
+Kode,Paket,Material / Equipment,Spesifikasi,Satuan,Volume,Harga satuan
+M01,A,Evaporator tube ice,24 tube ID32 L1200; unit lengkap bersertifikat sesuai desain,set,1,42000000
+M02,A,Ice cutter assembly,Guard dan gearbox termasuk motor 0.37 kW,set,1,8500000
+M03,A,Tangki air,SS304 600 x 450 x 250 mm,set,1,3500000
+M04,A,Ice discharge chute,SS304,set,1,1800000
+M05,A,Rangka baja,SHS 50 x 50 x 3 mm,batang 6 m,7,550000
+M06,A,Plat dudukan dan gusset,Baja karbon,kg,35,25000
+M07,A,Panel pelindung dan guard,SS304 / baja berlapis,set,1,2500000
+M08,A,Mounting dan fastener,Isolator getaran dan baut,set,1,1700000
+M09,A,Bahan finishing,Primer dan top coat,lot,1,950000
+R01,B,Kompresor semi-hermetik,Reciprocating 4 kW; seleksi pada duty 8.45 kW,unit,1,22500000
+R02,B,Kondensor udara,13 kW termasuk motor fan,unit,1,12500000
+R03,B,Liquid receiver,Unit pabrikan sesuai rating sistem,unit,1,3500000
+R04,B,Suction accumulator,Unit pabrikan sesuai rating sistem,unit,1,2900000
+R05,B,Filter drier,Kompatibel refrigeran dan duty,unit,1,850000
+R06,B,Sight glass,Kompatibel refrigeran dan duty,unit,1,550000
+R07,B,Solenoid valve liquid,Koil 24 VDC,unit,1,1650000
+R08,B,Expansion valve,Seleksi sesuai duty dan refrigeran,unit,1,2200000
+R09,B,Hot gas valve assembly,Valve dan perangkat pengendali tekanan,set,1,4500000
+R10,B,Pressure relief assembly,Perangkat proteksi bersertifikat,set,1,2400000
+R11,B,Pipa refrigerasi dan fitting,ACR copper; paket sesuai line list,lot,1,6500000
+R12,B,Insulasi pipa dan vapor barrier,Closed cell; sesuai temperatur kerja,lot,1,1750000
+R13,B,Refrigeran R449A,Alokasi pengadaan; charge sesuai OEM,lot,1,5000000
+R14,B,Service valve dan aksesoris,Kompatibel dengan rating sistem,lot,1,2000000
+R15,B,Pressure gauge,Discharge suction dan receiver,unit,3,350000
+R16,B,Pressure switch / protection,HP LP dan proteksi oli sesuai OEM,set,1,3000000
+W01,C,Pompa sirkulasi,2 m3/h; motor 0.37 kW,unit,1,2400000
+W02,C,Water distributor,SS304 food contact,set,1,2000000
+W03,C,Pipa air dan fitting,Food-contact suitable; DN15–32,lot,1,1750000
+W04,C,Makeup solenoid valve,24 VDC,unit,1,650000
+W05,C,Drain dan valve manual,Food-contact suitable,set,1,900000
+W06,C,Level switch,Low dan high level,unit,2,450000
+W07,C,Flow switch,Water circulation proof,unit,1,650000
+E01,D,Panel enclosure,500 x 600 x 250 mm,unit,1,2500000
+E02,D,PLC,24 VDC; I/O sesuai register,unit,1,3500000
+E03,D,HMI touchscreen,7 inch,unit,1,4000000
+E04,D,Main disconnect dan proteksi,Seleksi berdasarkan koordinasi proteksi,set,1,2800000
+E05,D,Motor starter dan overload,4 cabang motor,set,4,850000
+E06,D,Power supply,24 VDC,unit,1,850000
+E07,D,Safety relay dan reset,Emergency stop dan guard monitoring,set,1,2500000
+E08,D,Emergency stop dan guard switch,Perangkat safety sesuai desain,set,1,1200000
+E09,D,Temperature sensor dan transmitter,Evaporator dan discharge,set,2,750000
+E10,D,Bin full sensor,Ice level,unit,1,650000
+E11,D,Indikator dan tombol,Push button dan pilot lamp,lot,1,650000
+E12,D,Terminal dan panel accessories,DIN rail duct terminal label,lot,1,1600000
+E13,D,Kabel dan gland,Power control PE dan terminasi,lot,1,2800000
+E14,D,Interposing relay dan fuse,24 VDC,lot,1,950000

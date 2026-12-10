@@ -1,0 +1,19 @@
+ID,Status,Action_completed,Outstanding_evidence
+A01,DOCUMENT ACTION COMPLETE,01 and Rev02 README active baseline,Review approved release
+A02,DESIGN ACTION PARTIAL,02 mass and sensitivity recalculated,24h measured capacity and validated cycle
+A03,DESIGN ACTION PARTIAL,02 explicit heat allocations,Transient thermal model/verified losses
+A04,HOLD,02 stress failure and 4DES alternate RFQ,Current OEM selection at full envelope
+A05,DESIGN ACTION PARTIAL,SHVN 38/1 candidate with catalogue screening,OEM 10K and worst-case duty/fan data
+A06,HOLD,04 supplier interface and pressure hazard requirements,Approved P&ID/harvest/relief/pressure design
+A07,DESIGN ACTION PARTIAL,07 model/family register,Exact MPN and duty approval
+A08,DESIGN ACTION PARTIAL,03 revised envelopes/nozzle interfaces,OEM dimensions and structure sign-off
+A09,DESIGN ACTION PARTIAL,02 tank volume and refill balance,Hydraulic and hygiene validation
+A10,DESIGN ACTION PARTIAL,03 pump duty and cutter criteria,Curve/torque/gearbox validation
+A11,HOLD,05 load/interfaces and protection requirements,Signed fault/coordination/cable study
+A12,DESIGN ACTION PARTIAL,06 21DI/10DO/4AI mapped; spare capacity,Actual addresses and load verification
+A13,HOLD,06 cause-effect and risk register,PLr and validated safety architecture
+A14,DESIGN ACTION PARTIAL,07 parent scope and drawing refs,Exact MPN quantities and datasheets
+A15,DESIGN ACTION PARTIAL,08 updated cost estimate,Supplier RFQ and final takeoff
+A16,DESIGN ACTION PARTIAL,09 A2 template and register,CAD drawings and plot verification
+A17,DESIGN ACTION PARTIAL,10 updated regulatory reference,Supplier and applicable legal verification
+A18,HOLD,11 FAT/SAT acceptance and O&M framework,Physical test evidence and signed handover

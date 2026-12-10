@@ -1,0 +1,29 @@
+Address,Tag,Signal,Type,BOM
+I0.0,SR-101,Safety healthy auxiliary,DI,E07
+I0.1,PSH-101,HP healthy auxiliary,DI,R16
+I0.2,PSL-101,LP status auxiliary,DI,R16
+I0.3,OP-101,Oil protection healthy auxiliary,DI,R16
+I0.4,LS-101,Water above low level,DI,W06
+I0.5,LS-102,Water high level,DI,W06
+I0.6,FS-101,Water flow proven,DI,W07
+I0.7,BS-101,Bin full,DI,E10
+I1.0,OL-101,Compressor overload healthy,DI,E05
+I1.1,OL-102,Fan overload healthy,DI,E05
+I1.2,OL-103,Pump overload healthy,DI,E05
+I1.3,OL-104,Cutter overload healthy,DI,E05
+I1.4,PB-101,Start request,DI,E11
+I1.5,PB-102,Stop request,DI,E11
+I1.6,PB-103,Reset request,DI,E11
+I1.7,KM-104,Cutter contactor feedback,DI,E05
+AI0,TT-101,Evaporator temperature,AI,E09
+AI1,TT-102,Discharge temperature,AI,E09
+Q0.0,KM-101,Compressor request,DO,E05
+Q0.1,KM-102,Fan request,DO,E05
+Q0.2,KM-103,Pump request,DO,E05
+Q0.3,KM-104,Cutter request,DO,E05
+Q0.4,SV-101,Liquid feed request,DO,R07
+Q0.5,HG-101,Harvest request,DO,R09
+Q0.6,WV-101,Makeup valve request,DO,W04
+Q0.7,HL-101,Run indication,DO,E11
+Q1.0,HL-102,Fault indication,DO,E11
+Q1.1,HL-103,Standby indication,DO,E11

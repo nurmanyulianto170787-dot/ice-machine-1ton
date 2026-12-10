@@ -1,0 +1,36 @@
+Signal,Description,Logical_terminal,Wire_label,Cable_ID,Interface
+DI-00,SR-101 safety healthy,X5:DI-00,W-DI-00,C06,24VDC logical input
+DI-01,PSH-101 HP healthy,X5:DI-01,W-DI-01,C07,24VDC logical input
+DI-02,PSL-101 LP status,X5:DI-02,W-DI-02,C08,24VDC logical input
+DI-03,CP-101D oil monitor healthy,X5:DI-03,W-DI-03,C09,24VDC logical input
+DI-04,LS-101 above low,X5:DI-04,W-DI-04,C10,24VDC logical input
+DI-05,LS-102 high,X5:DI-05,W-DI-05,C11,24VDC logical input
+DI-06,FS-101 flow,X5:DI-06,W-DI-06,C12,24VDC logical input
+DI-07,BS-101 bin full,X5:DI-07,W-DI-07,C13,24VDC logical input
+DI-08,OL-101 compressor healthy,X5:DI-08,W-DI-08,C14,24VDC logical input
+DI-09,OL-102 fan healthy,X5:DI-09,W-DI-09,C15,24VDC logical input
+DI-10,OL-103 pump healthy,X5:DI-10,W-DI-10,C16,24VDC logical input
+DI-11,OL-104 cutter healthy,X5:DI-11,W-DI-11,C17,24VDC logical input
+DI-12,PB-101 start,X5:DI-12,W-DI-12,C18,24VDC logical input
+DI-13,PB-102 stop,X5:DI-13,W-DI-13,C19,24VDC logical input
+DI-14,PB-103 process reset,X5:DI-14,W-DI-14,C20,24VDC logical input
+DI-15,KM-104 cutter feedback,X5:DI-15,W-DI-15,C21,24VDC logical input
+DI-16,KM-101 compressor feedback,X5:DI-16,W-DI-16,C22,24VDC logical input
+DI-17,KM-102 fan feedback,X5:DI-17,W-DI-17,C23,24VDC logical input
+DI-18,KM-103 pump feedback,X5:DI-18,W-DI-18,C24,24VDC logical input
+DI-19,CP-101A motor protection healthy,X5:DI-19,W-DI-19,C25,24VDC logical input
+DI-20,SR-101 reset/EDM diagnostic,X5:DI-20,W-DI-20,C26,24VDC logical input
+DO-00,KM-101 compressor request,X6:DO-00,W-DO-00,C27,24VDC logical request
+DO-01,KM-102 fan request,X6:DO-01,W-DO-01,C28,24VDC logical request
+DO-02,KM-103 pump request,X6:DO-02,W-DO-02,C29,24VDC logical request
+DO-03,KM-104 cutter request,X6:DO-03,W-DO-03,C30,24VDC logical request
+DO-04,SV-101 liquid request,X6:DO-04,W-DO-04,C31,24VDC logical request
+DO-05,HG-101 harvest subsystem request,X6:DO-05,W-DO-05,C32,24VDC logical request
+DO-06,WV-101 makeup request,X6:DO-06,W-DO-06,C33,24VDC logical request
+DO-07,HL-101 run,X6:DO-07,W-DO-07,C34,24VDC logical request
+DO-08,HL-102 fault,X6:DO-08,W-DO-08,C35,24VDC logical request
+DO-09,HL-103 standby,X6:DO-09,W-DO-09,C36,24VDC logical request
+AI-00,TT-101 evaporator temp,X8:AI-00,W-AI-00,C37,4-20mA model
+AI-01,TT-102 discharge temp,X8:AI-01,W-AI-01,C38,4-20mA model
+AI-02,PT-101 discharge pressure,X8:AI-02,W-AI-02,C39,4-20mA model
+AI-03,PT-102 suction pressure,X8:AI-03,W-AI-03,C40,4-20mA model

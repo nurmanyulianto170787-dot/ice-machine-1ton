@@ -1,0 +1,12 @@
+Line,From,To,Service,Nominal routing envelope,Insulation,Drawing
+RF-01,CP-101,CD-101,Discharge,OD 19.05 mm,Review,TIM1000-RF-002
+RF-02,CD-101,RC-101,Condensed liquid,OD 12.7 mm,None,TIM1000-RF-002
+RF-03,RC-101,FD-101,Receiver liquid,OD 12.7 mm,None,TIM1000-RF-002
+RF-04,FD-101,SG-101,Filtered liquid,OD 12.7 mm,None,TIM1000-RF-002
+RF-05,SG-101,SV-101,Liquid feed,OD 12.7 mm,None,TIM1000-RF-002
+RF-06,SV-101,XV-101,Liquid feed,OD 12.7 mm,None,TIM1000-RF-002
+RF-07,XV-101,EV-101,Two phase inlet,OD 15.88 mm,Closed cell,TIM1000-RF-002
+RF-08,EV-101,AC-101,Suction return,OD 28.58 mm,Closed cell,TIM1000-RF-002
+RF-09,AC-101,CP-101,Suction return,OD 28.58 mm,Closed cell,TIM1000-RF-002
+RF-10,CP-101 discharge branch,HG-101,Hot gas,OD 19.05 mm,Review,TIM1000-RF-002
+RF-11,HG-101,EV-101,Harvest gas,OD 19.05 mm,Review,TIM1000-RF-002

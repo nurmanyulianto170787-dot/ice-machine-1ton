@@ -1,0 +1,25 @@
+Number,Title,Scale,Input,Status,Sheet,Revision
+TIM1000-GA-001,General Arrangement,1:10,03-Mechanical-Envelope.csv;03-Mechanical-Details.md;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A2,03
+TIM1000-GA-002,Isometric View,1:10,03-Mechanical-Envelope.csv;03-Mechanical-Details.md;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A2,03
+TIM1000-ME-001,Main Frame Fabrication,1:5,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-ME-002,Evaporator Assembly,1:5,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-ME-003,Evaporator Section Detail,1:2,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-ME-004,Ice Cutter Assembly,1:5,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-ME-005,Water Tank Assembly,1:5,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-ME-006,Equipment Mounting Detail,1:2,03-Mechanical-Details.md;02-Equipment.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-RF-001,Refrigeration P&ID,NTS,04-Process-and-Water.md;02-Equipment.csv;04-Line-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-RF-002,Refrigerant Piping Layout,1:10,04-Process-and-Water.md;02-Equipment.csv;04-Line-Schedule.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-RF-003,Refrigerant Piping Isometric,NTS,04-Process-and-Water.md;02-Equipment.csv;04-Line-Schedule.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-PL-001,Water Circulation Diagram,NTS,04-Process-and-Water.md;04-Line-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-PL-002,Water Piping Layout,1:10,04-Process-and-Water.md;04-Line-Schedule.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-001,Single Line Diagram,NTS,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-002,Power Circuit Diagram,NTS,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-003,Control Circuit Diagram,NTS,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-004,Control Panel Layout,1:5,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv;07-BIM/BIM-Model.json,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-005,Terminal Connection Diagram,NTS,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-EL-006,Cable Schedule,NTS,05-Electrical-and-Safety.md;06-PLC-IO.csv;05-Terminal-Wire-Schedule.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-AU-001,PLC I/O Mapping,NTS,06-Control-Model.md;06-PLC-IO.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-AU-002,PLC Ladder Diagram,NTS,06-Control-Model.md;06-PLC-IO.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-AU-003,Sequence of Operation,NTS,06-Control-Model.md;06-PLC-IO.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-AU-004,HMI Screen Layout,NTS,06-Control-Model.md;06-PLC-IO.csv,VIRTUAL DRAFTING INPUT,A3,03
+TIM1000-DO-001,Bill of Materials,NTS,09-BOM.csv;02-Equipment.csv,VIRTUAL DRAFTING INPUT,A3,03

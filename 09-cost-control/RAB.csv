@@ -1,0 +1,11 @@
+Paket,Uraian,Material,Tenaga jasa,Jumlah
+A,Mekanikal & fabrikasi,65675000,4900000,70575000
+B,Sistem refrigerasi,72850000,5400000,78250000
+C,Sirkulasi air,9250000,1400000,10650000
+D,Elektrikal & otomasi,28900000,6450000,35350000
+E,Engineering pengujian & logistik,0,14700000,14700000
+TOTAL,Biaya langsung,,,209525000
+OHP,Overhead & profit 12%,,,25143000
+CAD,Cadangan biaya 5%,,,10476250
+TOTAL,Anggaran sebelum pajak,,,245144250
+ROUND,Pembulatan,,,246000000

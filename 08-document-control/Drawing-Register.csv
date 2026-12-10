@@ -1,0 +1,25 @@
+Number,Title,Scale,Input,Status
+TIM1000-GA-001,General Arrangement,1:10,Mechanical Data,TO DRAFT
+TIM1000-GA-002,Isometric View,1:10,Mechanical Data,TO DRAFT
+TIM1000-ME-001,Main Frame Fabrication,1:5,Mechanical Data,TO DRAFT
+TIM1000-ME-002,Evaporator Assembly,1:5,Mechanical Data,TO DRAFT
+TIM1000-ME-003,Evaporator Section Detail,1:2,Schematic section only,TO DRAFT
+TIM1000-ME-004,Ice Cutter Assembly,1:5,Mechanical Data,TO DRAFT
+TIM1000-ME-005,Water Tank Assembly,1:5,Mechanical Data,TO DRAFT
+TIM1000-ME-006,Equipment Mounting Detail,1:2,Mechanical Data,TO DRAFT
+TIM1000-RF-001,Refrigeration P&ID,NTS,Refrigeration Data,TO DRAFT
+TIM1000-RF-002,Refrigerant Piping Layout,1:10,Line List,TO DRAFT
+TIM1000-RF-003,Refrigerant Piping Isometric,NTS,Line List,TO DRAFT
+TIM1000-PL-001,Water Circulation Diagram,NTS,Water System,TO DRAFT
+TIM1000-PL-002,Water Piping Layout,1:10,Water System,TO DRAFT
+TIM1000-EL-001,Single Line Diagram,NTS,Electrical Data,TO DRAFT
+TIM1000-EL-002,Power Circuit Diagram,NTS,Electrical Data,TO DRAFT
+TIM1000-EL-003,Control Circuit Diagram,NTS,Electrical Data and I/O,TO DRAFT
+TIM1000-EL-004,Control Panel Layout,1:5,Electrical Data,TO DRAFT
+TIM1000-EL-005,Terminal Connection Diagram,NTS,Electrical Data,TO DRAFT
+TIM1000-EL-006,Cable Schedule,NTS,Electrical Data,TO DRAFT
+TIM1000-AU-001,PLC I/O Mapping,NTS,PLC IO,TO DRAFT
+TIM1000-AU-002,PLC Ladder Diagram,NTS,Sequence and I/O offline model,TO DRAFT
+TIM1000-AU-003,Sequence of Operation,NTS,Sequence and Interlocks,TO DRAFT
+TIM1000-AU-004,HMI Screen Layout,NTS,Sequence and Interlocks,TO DRAFT
+TIM1000-DO-001,Bill of Materials,NTS,BOM cost control,DATA AVAILABLE

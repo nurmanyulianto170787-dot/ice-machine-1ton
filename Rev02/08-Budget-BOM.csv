@@ -1,0 +1,53 @@
+Kode,Paket,Material / Equipment,Spesifikasi,Satuan,Volume,Harga satuan,Jumlah,Price_basis
+M01,A,Evaporator tube ice,26 tube; certified vendor assembly,set,1,49000000,49000000,Internal budget allowance - not quote
+M02,A,Ice cutter assembly,Cutter and SEW gearmotor package,set,1,12500000,12500000,Internal budget allowance - not quote
+M03,A,Tangki air,SS304 tank 700x500x350 internal,set,1,5500000,5500000,Internal budget allowance - not quote
+M04,A,Ice discharge chute,SS304,set,1,1800000,1800000,Internal budget allowance - not quote
+M05,A,Rangka baja,Frame stock budget; takeoff pending,batang 6 m,7,650000,4550000,Internal budget allowance - not quote
+M06,A,Plat dudukan dan gusset,Baja karbon,kg,35,25000,875000,Internal budget allowance - not quote
+M07,A,Panel pelindung dan guard,SS304 / baja berlapis,set,1,2500000,2500000,Internal budget allowance - not quote
+M08,A,Mounting dan fastener,Isolator getaran dan baut,set,1,1700000,1700000,Internal budget allowance - not quote
+M09,A,Bahan finishing,Primer dan top coat,lot,1,950000,950000,Internal budget allowance - not quote
+R01,B,Kompresor semi-hermetik,BITZER 4EES nominal candidate and included accessories,unit,1,34000000,34000000,Internal budget allowance - not quote
+R02,B,Kondensor udara,LU-VE SHVN 38/1 with four OEM fans,unit,1,26000000,26000000,Internal budget allowance - not quote
+R03,B,Liquid receiver,Unit pabrikan sesuai rating sistem,unit,1,3500000,3500000,Internal budget allowance - not quote
+R04,B,Suction accumulator,Unit pabrikan sesuai rating sistem,unit,1,2900000,2900000,Internal budget allowance - not quote
+R05,B,Filter drier,Kompatibel refrigeran dan duty,unit,1,850000,850000,Internal budget allowance - not quote
+R06,B,Sight glass,Kompatibel refrigeran dan duty,unit,1,550000,550000,Internal budget allowance - not quote
+R07,B,Solenoid valve liquid,Koil 24 VDC,unit,1,1650000,1650000,Internal budget allowance - not quote
+R08,B,Expansion valve,Seleksi sesuai duty dan refrigeran,unit,1,2200000,2200000,Internal budget allowance - not quote
+R09,B,Hot gas valve assembly,Engineered harvest package,set,1,8500000,8500000,Internal budget allowance - not quote
+R10,B,Pressure relief assembly,Perangkat proteksi bersertifikat,set,1,2400000,2400000,Internal budget allowance - not quote
+R11,B,Pipa refrigerasi dan fitting,ACR copper; paket sesuai line list,lot,1,6500000,6500000,Internal budget allowance - not quote
+R12,B,Insulasi pipa dan vapor barrier,Closed cell; sesuai temperatur kerja,lot,1,1750000,1750000,Internal budget allowance - not quote
+R13,B,Refrigeran R449A,R404A legal supplier; charge by OEM,lot,1,6500000,6500000,Internal budget allowance - not quote
+R14,B,Service valve dan aksesoris,Kompatibel dengan rating sistem,lot,1,2000000,2000000,Internal budget allowance - not quote
+R15,B,Pressure gauge,Discharge suction dan receiver,unit,3,350000,1050000,Internal budget allowance - not quote
+R16,B,Pressure switch / protection,HP LP dan proteksi oli sesuai OEM,set,1,3000000,3000000,Internal budget allowance - not quote
+W01,C,Pompa sirkulasi,Grundfos 96961023,unit,1,5800000,5800000,Internal budget allowance - not quote
+W02,C,Water distributor,SS304 food contact,set,1,2000000,2000000,Internal budget allowance - not quote
+W03,C,Pipa air dan fitting,Food-contact suitable; DN15–32,lot,1,1750000,1750000,Internal budget allowance - not quote
+W04,C,Makeup solenoid valve,24 VDC,unit,1,650000,650000,Internal budget allowance - not quote
+W05,C,Drain dan valve manual,Food-contact suitable,set,1,900000,900000,Internal budget allowance - not quote
+W06,C,Level switch,Low dan high level,unit,2,450000,900000,Internal budget allowance - not quote
+W07,C,Flow switch,Water circulation proof,unit,1,650000,650000,Internal budget allowance - not quote
+E01,D,Panel enclosure,Schneider enclosure 800H x600W x300D,unit,1,4500000,4500000,Internal budget allowance - not quote
+E02,D,PLC,Schneider M221 TM221CE40T,unit,1,6500000,6500000,Internal budget allowance - not quote
+E03,D,HMI touchscreen,Schneider HMIST6400,unit,1,8500000,8500000,Internal budget allowance - not quote
+E04,D,Main disconnect dan proteksi,Seleksi berdasarkan koordinasi proteksi,set,1,2800000,2800000,Internal budget allowance - not quote
+E05,D,Motor starter dan overload,Four motor branch package; actual ratings pending,set,4,1800000,7200000,Internal budget allowance - not quote
+E06,D,Power supply,Schneider 24VDC 10A PSU,unit,1,2500000,2500000,Internal budget allowance - not quote
+E07,D,Safety relay dan reset,Safety relay and controls allocation,set,1,4500000,4500000,Internal budget allowance - not quote
+E08,D,Emergency stop dan guard switch,Perangkat safety sesuai desain,set,1,1200000,1200000,Internal budget allowance - not quote
+E09,D,Temperature sensor dan transmitter,WIKA temperature transmitters,set,2,2800000,5600000,Internal budget allowance - not quote
+E10,D,Bin full sensor,Ice level,unit,1,650000,650000,Internal budget allowance - not quote
+E11,D,Indikator dan tombol,Push button dan pilot lamp,lot,1,650000,650000,Internal budget allowance - not quote
+E12,D,Terminal dan panel accessories,DIN rail duct terminal label,lot,1,1600000,1600000,Internal budget allowance - not quote
+E13,D,Kabel dan gland,Power control PE dan terminasi,lot,1,2800000,2800000,Internal budget allowance - not quote
+E14,D,Interposing relay dan fuse,24 VDC,lot,1,950000,950000,Internal budget allowance - not quote
+R17,B,Oil separator and compressor optional accessories,RFQ allowance excluding factory included items,lot,1,8500000,8500000,Internal budget allowance - not quote
+R18,B,Pressure transmitters,Danfoss AKS 33 family,unit,2,2500000,5000000,Internal budget allowance - not quote
+R19,B,Refrigerant detection and ventilation allowance,Risk-based selection,lot,1,6000000,6000000,Internal budget allowance - not quote
+W08,C,Backflow and sanitary accessories,Potable approval and cleanability,lot,1,4000000,4000000,Internal budget allowance - not quote
+E15,D,Analog module,Schneider TM3AI4,unit,2,2500000,5000000,Internal budget allowance - not quote
+E16,D,Safety contactor and EDM allowance,Risk-based validation,lot,1,4500000,4500000,Internal budget allowance - not quote

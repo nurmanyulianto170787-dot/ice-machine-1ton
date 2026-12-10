@@ -1,0 +1,19 @@
+ID,Virtual_disposition,Evidence,Physical_scope_excluded
+A01,CLOSED VIRTUAL,Rev03 active master,Physical release
+A02,PASS VIRTUAL,T01 mass and cycle accounting,Measured yield
+A03,PASS SCREENING,T02/T03 allocated heat budget,Transient heat transfer verification
+A04,PASS SCREENING,4CES catalog selection T02/T03,Actual OEM duty
+A05,PASS SCREENING,T04 condenser screening and capped warm start,Actual condenser selection
+A06,MODELED,04 process subsystem and F12/R12/N12,Physical piping and pressure relief design
+A07,LOCKED VIRTUAL,02 equipment model and SIM identity D01,Exact commercial SKU where unavailable
+A08,PASS GEOMETRY PROXY,D02/D08 envelope and stock,Detailed mounts and strength
+A09,PASS VIRTUAL,T05/T12 tank balance,Hydraulic and sanitary certification
+A10,PASS PROXY,T11 torque and 04 pump calculation,Physical pump curve and cutter testing
+A11,MODELED,05 functional power architecture and T10,Actual protection coordination
+A12,PASS VIRTUAL,D03 I/O allocation and T10,Actual PLC terminals/program
+A13,PASS BEHAVIOR,F/R/N fault tests and T07,Physical safety validation
+A14,LOCKED VIRTUAL,D01 and budget package register,Actual MPN and physical takeoff
+A15,PASS ARITHMETIC,D04 budget,Vendor quotes
+A16,PASS INPUT,D05/D07 drawing register and space check,24 CAD outputs to draft
+A17,DOCUMENTED,R404A owner requirement / compliance note,Legal supplier procurement review
+A18,PASS BEHAVIOR,11 test source/results,Physical FAT SAT and signed handover

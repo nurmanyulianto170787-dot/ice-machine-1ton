@@ -1,0 +1,3 @@
+# Release decision
+10 Desember 2026 | Rev.02 | DESIGN DEVELOPMENT — NOT FOR CONSTRUCTION
+18 audit findings accounted for; 1 document action complete, 12 design actions partial, 5 hold. No findings declared physically closed without evidence. Concept/drafting development permitted; production drawings, pressure component purchasing, fabrication, energization and acceptance HOLD. Mandatory evidence: OEM approved selections, certified pressure design and P&ID, structural and hygiene verification, electrical protection and machine safety validation, controlled drawings, actual BOM and quotes, qualified FAT/SAT and authorized signatures. Responsible reviewer and approval dates remain blank until real sign-off. Drafting development must carry NOT FOR CONSTRUCTION status.

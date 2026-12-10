@@ -1,0 +1,21 @@
+Line_ID,From,To,Service,Virtual_size,Scope
+RF01,CP-101,OS-101,Discharge,22 OD,Drafting envelope only
+RF02,OS-101,CD-101,Discharge,22 OD,Drafting envelope only
+RF03,CD-101,RC-101,Liquid,12.7 OD,Drafting envelope only
+RF04,RC-101,FD-101,Liquid,12.7 OD,Drafting envelope only
+RF05,FD-101,SG-101,Liquid,12.7 OD,Drafting envelope only
+RF06,SG-101,SV-101,Liquid,12.7 OD,Drafting envelope only
+RF07,SV-101,XV-101,Liquid,12.7 OD,Drafting envelope only
+RF08,XV-101,EV-101,Evaporator feed,15.88 OD,Drafting envelope only
+RF09,EV-101,AC-101,Suction,28.6 OD,Drafting envelope only
+RF10,AC-101,CP-101,Suction,28.6 OD,Drafting envelope only
+RF11,Discharge header,HG-101/HG-102,Harvest block input,22 OD,Drafting envelope only
+RF12,HG-101/HG-102,EV-101,Harvest block interface,22 OD,Drafting envelope only
+RF13,HG-101/HG-102,Protected inventory block,Abstract return,NTS logical,Drafting envelope only
+WT01,Potable air gap,WV-101,Makeup,DN15,Drafting envelope only
+WT02,WV-101,TK-101,Makeup,DN15,Drafting envelope only
+WT03,TK-101,WP-101,Pump suction,DN25,Drafting envelope only
+WT04,WP-101,WD-101,Circulation,DN25,Drafting envelope only
+WT05,WD-101,EV-101,Water feed,DN25,Drafting envelope only
+WT06,EV-101,TK-101,Gravity return,DN32,Drafting envelope only
+WT07,TK-101,DV-101,Drain/purge,DN25,Drafting envelope only

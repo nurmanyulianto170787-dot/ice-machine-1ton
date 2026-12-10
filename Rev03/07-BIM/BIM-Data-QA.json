@@ -1,0 +1,22 @@
+{
+  "equipment": 10,
+  "primitives": 85,
+  "tubes": 26,
+  "condenser_fans": 4,
+  "connections": 20,
+  "unique_ids": true,
+  "mesh_count": 16,
+  "glTF_nodes": 97,
+  "unrouted_connections": 20,
+  "glTFVersion": "2.0",
+  "allMeshReferencesValid": true,
+  "allChildReferencesValid": true,
+  "allAccessorViewsValid": true,
+  "allBufferViewsInBounds": true,
+  "tubeCount": 26,
+  "allPrimitivesHaveParent": true,
+  "routeStatus": "20 logical links; no routed geometry",
+  "fullClashCheck": "NOT RUN; reserved for detailed model",
+  "IFC": "NOT GENERATED",
+  "STEP": "NOT GENERATED"
+}

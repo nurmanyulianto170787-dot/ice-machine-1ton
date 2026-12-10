@@ -1,0 +1,1984 @@
+{
+  "project": "TIM-1000",
+  "revision": "03-BIM01",
+  "scope": "virtual coordination; no fabrication",
+  "units": "mm",
+  "axes": {
+    "x": "right",
+    "y": "rear",
+    "z": "up"
+  },
+  "module_origins_mm": {
+    "Skid": [
+      0,
+      0,
+      0
+    ],
+    "Remote": [
+      3000,
+      0,
+      0
+    ]
+  },
+  "remote_placement": "virtual scene offset only",
+  "skid_envelope_mm": [
+    1900,
+    1000,
+    2400
+  ],
+  "materials": {
+    "steel": [
+      0.32,
+      0.37,
+      0.42,
+      1
+    ],
+    "ss": [
+      0.72,
+      0.76,
+      0.8,
+      1
+    ],
+    "black": [
+      0.16,
+      0.19,
+      0.22,
+      1
+    ],
+    "green": [
+      0.16,
+      0.45,
+      0.32,
+      1
+    ],
+    "panel": [
+      0.82,
+      0.84,
+      0.83,
+      1
+    ],
+    "screen": [
+      0.09,
+      0.18,
+      0.23,
+      1
+    ],
+    "copper": [
+      0.72,
+      0.38,
+      0.18,
+      1
+    ],
+    "water": [
+      0.18,
+      0.54,
+      0.75,
+      0.42
+    ],
+    "shell": [
+      0.35,
+      0.42,
+      0.48,
+      0.25
+    ],
+    "fan": [
+      0.19,
+      0.24,
+      0.29,
+      1
+    ],
+    "red": [
+      0.8,
+      0.12,
+      0.1,
+      1
+    ]
+  },
+  "equipment": [
+    {
+      "tag": "EV-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        100,
+        150,
+        800
+      ],
+      "origin_mm": [
+        100,
+        150,
+        800
+      ],
+      "size_mm": [
+        650,
+        650,
+        1400
+      ],
+      "brand": "ReBith design / certified vessel fabricator",
+      "model": "TIM1000-EV-26",
+      "sim_id": "TIM-SIM-EV-101",
+      "drawing": "TIM1000-GA-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "CT-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        100,
+        150,
+        550
+      ],
+      "origin_mm": [
+        100,
+        150,
+        550
+      ],
+      "size_mm": [
+        650,
+        650,
+        250
+      ],
+      "brand": "ReBith design / specialist fabricator",
+      "model": "TIM1000-CT-01",
+      "sim_id": "TIM-SIM-CT-101",
+      "drawing": "TIM1000-GA-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "TK-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        100,
+        250,
+        100
+      ],
+      "origin_mm": [
+        100,
+        250,
+        100
+      ],
+      "size_mm": [
+        740,
+        540,
+        380
+      ],
+      "brand": "Local SS fabricator",
+      "model": "TIM1000-TK-01",
+      "sim_id": "TIM-SIM-TK-101",
+      "drawing": "TIM1000-GA-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "CH-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        225,
+        0,
+        550
+      ],
+      "origin_mm": [
+        225,
+        0,
+        550
+      ],
+      "size_mm": [
+        400,
+        150,
+        200
+      ],
+      "brand": "Local SS fabricator",
+      "model": "TIM1000-CH-01",
+      "sim_id": "TIM-SIM-CH-101",
+      "drawing": "TIM1000-GA-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "CP-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        1000,
+        100,
+        700
+      ],
+      "origin_mm": [
+        1000,
+        100,
+        700
+      ],
+      "size_mm": [
+        600,
+        550,
+        500
+      ],
+      "brand": "BITZER",
+      "model": "4CES-6Y-40S | 400V | 32.48 m3/h",
+      "sim_id": "TIM-SIM-CP-101",
+      "drawing": "TIM1000-RF-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "RC-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        1000,
+        100,
+        100
+      ],
+      "origin_mm": [
+        1000,
+        100,
+        100
+      ],
+      "size_mm": [
+        600,
+        400,
+        350
+      ],
+      "brand": "HENRY Technologies",
+      "model": "Horizontal receiver | 12 L virtual volume",
+      "sim_id": "TIM-SIM-RC-101",
+      "drawing": "TIM1000-RF-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "AC-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        1650,
+        550,
+        100
+      ],
+      "origin_mm": [
+        1650,
+        550,
+        100
+      ],
+      "size_mm": [
+        200,
+        200,
+        550
+      ],
+      "brand": "HENRY Technologies",
+      "model": "Vertical accumulator | 8 L virtual volume",
+      "sim_id": "TIM-SIM-AC-101",
+      "drawing": "TIM1000-RF-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "WP-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        850,
+        550,
+        100
+      ],
+      "origin_mm": [
+        850,
+        550,
+        100
+      ],
+      "size_mm": [
+        330,
+        250,
+        250
+      ],
+      "brand": "Grundfos",
+      "model": "CM3-2 A-R-I-E-AQQE 96961023",
+      "sim_id": "TIM-SIM-WP-101",
+      "drawing": "TIM1000-PL-001",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "PN-101",
+      "module": "Skid",
+      "local_origin_mm": [
+        1100,
+        100,
+        1450
+      ],
+      "origin_mm": [
+        1100,
+        100,
+        1450
+      ],
+      "size_mm": [
+        600,
+        300,
+        800
+      ],
+      "brand": "Schneider Electric",
+      "model": "Spacial 800H x600W x300D IP55 model",
+      "sim_id": "TIM-SIM-PN-101",
+      "drawing": "TIM1000-EL-003",
+      "geometry_class": "virtual coordination geometry"
+    },
+    {
+      "tag": "CD-101",
+      "module": "Remote",
+      "local_origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "origin_mm": [
+        3000,
+        0,
+        0
+      ],
+      "size_mm": [
+        1298,
+        469,
+        1127
+      ],
+      "brand": "LU-VE",
+      "model": "SHVN 38/1",
+      "sim_id": "TIM-SIM-CD-101",
+      "drawing": "TIM1000-RF-001",
+      "geometry_class": "virtual coordination geometry"
+    }
+  ],
+  "primitives": [
+    {
+      "id": "FR-P-25-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        25,
+        25,
+        1200
+      ],
+      "size_mm": [
+        50,
+        50,
+        2300
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-P-25-975",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        25,
+        975,
+        1200
+      ],
+      "size_mm": [
+        50,
+        50,
+        2300
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-P-1875-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1875,
+        25,
+        1200
+      ],
+      "size_mm": [
+        50,
+        50,
+        2300
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-P-1875-975",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1875,
+        975,
+        1200
+      ],
+      "size_mm": [
+        50,
+        50,
+        2300
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-X-25-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        25,
+        25
+      ],
+      "size_mm": [
+        1900,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-X-25-975",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        975,
+        25
+      ],
+      "size_mm": [
+        1900,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-Y-25-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        25,
+        500,
+        25
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-Y-25-1875",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1875,
+        500,
+        25
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-X-2375-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        25,
+        2375
+      ],
+      "size_mm": [
+        1900,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-X-2375-975",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        975,
+        2375
+      ],
+      "size_mm": [
+        1900,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-Y-2375-25",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        25,
+        500,
+        2375
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-Y-2375-1875",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1875,
+        500,
+        2375
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-M-75-75",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        75,
+        75
+      ],
+      "size_mm": [
+        1800,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-M-75-925",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        925,
+        75
+      ],
+      "size_mm": [
+        1800,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-M-675-75",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        75,
+        675
+      ],
+      "size_mm": [
+        1800,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-M-675-925",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        950,
+        925,
+        675
+      ],
+      "size_mm": [
+        1800,
+        50,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-75-450",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        450,
+        500,
+        75
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-75-1400",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1400,
+        500,
+        75
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-675-450",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        450,
+        500,
+        675
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-675-1400",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1400,
+        500,
+        675
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-1400-450",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        450,
+        500,
+        1400
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "FR-C-1400-1400",
+      "parent": "FR-101",
+      "shape": "box",
+      "center_mm": [
+        1400,
+        500,
+        1400
+      ],
+      "size_mm": [
+        50,
+        900,
+        50
+      ],
+      "material": "steel",
+      "role": "frame"
+    },
+    {
+      "id": "EV-SHELL",
+      "parent": "EV-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        425,
+        475,
+        1500
+      ],
+      "size_mm": [
+        650,
+        650,
+        1400
+      ],
+      "material": "shell",
+      "role": "envelope"
+    },
+    {
+      "id": "EV-T-1-1",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        295,
+        345,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-1-2",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        360,
+        345,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-1-3",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        425,
+        345,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-1-4",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        490,
+        345,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-1-5",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        555,
+        345,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-2-1",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        295,
+        410,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-2-2",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        360,
+        410,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-2-3",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        425,
+        410,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-2-4",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        490,
+        410,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-2-5",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        555,
+        410,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-1",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        262.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-2",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        327.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-3",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        392.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-4",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        457.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-5",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        522.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-3-6",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        587.5,
+        475,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-4-1",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        295,
+        540,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-4-2",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        360,
+        540,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-4-3",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        425,
+        540,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-4-4",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        490,
+        540,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-4-5",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        555,
+        540,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-5-1",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        295,
+        605,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-5-2",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        360,
+        605,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-5-3",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        425,
+        605,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-5-4",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        490,
+        605,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-T-5-5",
+      "parent": "EV-101",
+      "shape": "tubeZ",
+      "center_mm": [
+        555,
+        605,
+        1500
+      ],
+      "size_mm": [
+        38,
+        38,
+        1200
+      ],
+      "material": "ss",
+      "role": "virtual tube OD38 ID32"
+    },
+    {
+      "id": "EV-END-80",
+      "parent": "EV-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        425,
+        475,
+        880
+      ],
+      "size_mm": [
+        650,
+        650,
+        30
+      ],
+      "material": "black",
+      "role": "envelope end"
+    },
+    {
+      "id": "EV-END-1320",
+      "parent": "EV-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        425,
+        475,
+        2120
+      ],
+      "size_mm": [
+        650,
+        650,
+        30
+      ],
+      "material": "black",
+      "role": "envelope end"
+    },
+    {
+      "id": "CT-GUARD",
+      "parent": "CT-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        425,
+        475,
+        675
+      ],
+      "size_mm": [
+        630,
+        630,
+        250
+      ],
+      "material": "shell",
+      "role": "guard envelope"
+    },
+    {
+      "id": "CT-ROTOR",
+      "parent": "CT-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        425,
+        475,
+        675
+      ],
+      "size_mm": [
+        300,
+        300,
+        20
+      ],
+      "material": "ss",
+      "role": "virtual rotor"
+    },
+    {
+      "id": "CT-DRIVE",
+      "parent": "CT-101",
+      "shape": "box",
+      "center_mm": [
+        425,
+        475,
+        595
+      ],
+      "size_mm": [
+        200,
+        200,
+        90
+      ],
+      "material": "steel",
+      "role": "drive proxy"
+    },
+    {
+      "id": "TK-BASE",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        470,
+        520,
+        115
+      ],
+      "size_mm": [
+        740,
+        540,
+        30
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "TK-X-10",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        110,
+        520,
+        290
+      ],
+      "size_mm": [
+        20,
+        540,
+        350
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "TK-X-730",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        830,
+        520,
+        290
+      ],
+      "size_mm": [
+        20,
+        540,
+        350
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "TK-Y-10",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        470,
+        260,
+        290
+      ],
+      "size_mm": [
+        700,
+        20,
+        350
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "TK-Y-530",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        470,
+        780,
+        290
+      ],
+      "size_mm": [
+        700,
+        20,
+        350
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "TK-WATER",
+      "parent": "TK-101",
+      "shape": "box",
+      "center_mm": [
+        470,
+        520,
+        245
+      ],
+      "size_mm": [
+        700,
+        500,
+        230
+      ],
+      "material": "water",
+      "role": "water level proxy"
+    },
+    {
+      "id": "CH-BODY",
+      "parent": "CH-101",
+      "shape": "box",
+      "center_mm": [
+        425,
+        75,
+        650
+      ],
+      "size_mm": [
+        400,
+        150,
+        12
+      ],
+      "material": "ss",
+      "role": "chute proxy",
+      "rotation_deg": [
+        -35,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "CH-SIDE-7",
+      "parent": "CH-101",
+      "shape": "box",
+      "center_mm": [
+        232,
+        75,
+        650
+      ],
+      "size_mm": [
+        14,
+        150,
+        100
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "CH-SIDE-393",
+      "parent": "CH-101",
+      "shape": "box",
+      "center_mm": [
+        618,
+        75,
+        650
+      ],
+      "size_mm": [
+        14,
+        150,
+        100
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "CP-BODY",
+      "parent": "CP-101",
+      "shape": "box",
+      "center_mm": [
+        1300,
+        375,
+        920
+      ],
+      "size_mm": [
+        580,
+        370,
+        300
+      ],
+      "material": "green",
+      "role": "compressor proxy"
+    },
+    {
+      "id": "CP-MOTOR",
+      "parent": "CP-101",
+      "shape": "cylinderX",
+      "center_mm": [
+        1240,
+        375,
+        930
+      ],
+      "size_mm": [
+        370,
+        400,
+        400
+      ],
+      "material": "green",
+      "role": "detail"
+    },
+    {
+      "id": "CP-HEAD-165-155",
+      "parent": "CP-101",
+      "shape": "box",
+      "center_mm": [
+        1165,
+        255,
+        1100
+      ],
+      "size_mm": [
+        220,
+        205,
+        130
+      ],
+      "material": "green",
+      "role": "detail"
+    },
+    {
+      "id": "CP-HEAD-165-395",
+      "parent": "CP-101",
+      "shape": "box",
+      "center_mm": [
+        1165,
+        495,
+        1100
+      ],
+      "size_mm": [
+        220,
+        205,
+        130
+      ],
+      "material": "green",
+      "role": "detail"
+    },
+    {
+      "id": "CP-HEAD-435-155",
+      "parent": "CP-101",
+      "shape": "box",
+      "center_mm": [
+        1435,
+        255,
+        1100
+      ],
+      "size_mm": [
+        220,
+        205,
+        130
+      ],
+      "material": "green",
+      "role": "detail"
+    },
+    {
+      "id": "CP-HEAD-435-395",
+      "parent": "CP-101",
+      "shape": "box",
+      "center_mm": [
+        1435,
+        495,
+        1100
+      ],
+      "size_mm": [
+        220,
+        205,
+        130
+      ],
+      "material": "green",
+      "role": "detail"
+    },
+    {
+      "id": "RC-BODY",
+      "parent": "RC-101",
+      "shape": "cylinderX",
+      "center_mm": [
+        1300,
+        300,
+        280
+      ],
+      "size_mm": [
+        600,
+        300,
+        300
+      ],
+      "material": "ss",
+      "role": "receiver proxy"
+    },
+    {
+      "id": "AC-BODY",
+      "parent": "AC-101",
+      "shape": "cylinderZ",
+      "center_mm": [
+        1750,
+        650,
+        375
+      ],
+      "size_mm": [
+        200,
+        200,
+        550
+      ],
+      "material": "ss",
+      "role": "accumulator proxy"
+    },
+    {
+      "id": "WP-BODY",
+      "parent": "WP-101",
+      "shape": "cylinderX",
+      "center_mm": [
+        1015,
+        675,
+        225
+      ],
+      "size_mm": [
+        330,
+        220,
+        220
+      ],
+      "material": "steel",
+      "role": "pump proxy"
+    },
+    {
+      "id": "PN-BODY",
+      "parent": "PN-101",
+      "shape": "box",
+      "center_mm": [
+        1400,
+        250,
+        1850
+      ],
+      "size_mm": [
+        600,
+        300,
+        800
+      ],
+      "material": "panel",
+      "role": "enclosure"
+    },
+    {
+      "id": "PN-HMI",
+      "parent": "PN-101",
+      "shape": "box",
+      "center_mm": [
+        1400,
+        105,
+        1960
+      ],
+      "size_mm": [
+        210,
+        10,
+        155
+      ],
+      "material": "screen",
+      "role": "HMI face proxy"
+    },
+    {
+      "id": "PN-ESTOP",
+      "parent": "PN-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        1400,
+        107,
+        1795
+      ],
+      "size_mm": [
+        42,
+        14,
+        42
+      ],
+      "material": "red",
+      "role": "detail"
+    },
+    {
+      "id": "CD-FRAME",
+      "parent": "CD-101",
+      "shape": "box",
+      "center_mm": [
+        3649,
+        234.5,
+        563.5
+      ],
+      "size_mm": [
+        1298,
+        469,
+        1127
+      ],
+      "material": "steel",
+      "role": "condenser envelope"
+    },
+    {
+      "id": "CD-FINS",
+      "parent": "CD-101",
+      "shape": "box",
+      "center_mm": [
+        3649,
+        30,
+        563.5
+      ],
+      "size_mm": [
+        1220,
+        40,
+        1050
+      ],
+      "material": "ss",
+      "role": "coil proxy"
+    },
+    {
+      "id": "CD-FAN-325-300",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3325,
+        440,
+        300
+      ],
+      "size_mm": [
+        350,
+        58,
+        350
+      ],
+      "material": "fan",
+      "role": "fan proxy"
+    },
+    {
+      "id": "CD-HUB-325-300",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3325,
+        466,
+        300
+      ],
+      "size_mm": [
+        85,
+        6,
+        85
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "CD-FAN-325-827",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3325,
+        440,
+        827
+      ],
+      "size_mm": [
+        350,
+        58,
+        350
+      ],
+      "material": "fan",
+      "role": "fan proxy"
+    },
+    {
+      "id": "CD-HUB-325-827",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3325,
+        466,
+        827
+      ],
+      "size_mm": [
+        85,
+        6,
+        85
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "CD-FAN-973-300",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3973,
+        440,
+        300
+      ],
+      "size_mm": [
+        350,
+        58,
+        350
+      ],
+      "material": "fan",
+      "role": "fan proxy"
+    },
+    {
+      "id": "CD-HUB-973-300",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3973,
+        466,
+        300
+      ],
+      "size_mm": [
+        85,
+        6,
+        85
+      ],
+      "material": "ss",
+      "role": "detail"
+    },
+    {
+      "id": "CD-FAN-973-827",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3973,
+        440,
+        827
+      ],
+      "size_mm": [
+        350,
+        58,
+        350
+      ],
+      "material": "fan",
+      "role": "fan proxy"
+    },
+    {
+      "id": "CD-HUB-973-827",
+      "parent": "CD-101",
+      "shape": "cylinderY",
+      "center_mm": [
+        3973,
+        466,
+        827
+      ],
+      "size_mm": [
+        85,
+        6,
+        85
+      ],
+      "material": "ss",
+      "role": "detail"
+    }
+  ],
+  "connections": [
+    {
+      "line_id": "RF01",
+      "from": "CP-101",
+      "to": "OS-101",
+      "service": "Discharge",
+      "size": "22 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF02",
+      "from": "OS-101",
+      "to": "CD-101",
+      "service": "Discharge",
+      "size": "22 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF03",
+      "from": "CD-101",
+      "to": "RC-101",
+      "service": "Liquid",
+      "size": "12.7 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF04",
+      "from": "RC-101",
+      "to": "FD-101",
+      "service": "Liquid",
+      "size": "12.7 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF05",
+      "from": "FD-101",
+      "to": "SG-101",
+      "service": "Liquid",
+      "size": "12.7 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF06",
+      "from": "SG-101",
+      "to": "SV-101",
+      "service": "Liquid",
+      "size": "12.7 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF07",
+      "from": "SV-101",
+      "to": "XV-101",
+      "service": "Liquid",
+      "size": "12.7 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF08",
+      "from": "XV-101",
+      "to": "EV-101",
+      "service": "Evaporator feed",
+      "size": "15.88 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF09",
+      "from": "EV-101",
+      "to": "AC-101",
+      "service": "Suction",
+      "size": "28.6 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF10",
+      "from": "AC-101",
+      "to": "CP-101",
+      "service": "Suction",
+      "size": "28.6 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF11",
+      "from": "Discharge header",
+      "to": "HG-101/HG-102",
+      "service": "Harvest block input",
+      "size": "22 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF12",
+      "from": "HG-101/HG-102",
+      "to": "EV-101",
+      "service": "Harvest block interface",
+      "size": "22 OD",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "RF13",
+      "from": "HG-101/HG-102",
+      "to": "Protected inventory block",
+      "service": "Abstract return",
+      "size": "NTS logical",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT01",
+      "from": "Potable air gap",
+      "to": "WV-101",
+      "service": "Makeup",
+      "size": "DN15",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT02",
+      "from": "WV-101",
+      "to": "TK-101",
+      "service": "Makeup",
+      "size": "DN15",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT03",
+      "from": "TK-101",
+      "to": "WP-101",
+      "service": "Pump suction",
+      "size": "DN25",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT04",
+      "from": "WP-101",
+      "to": "WD-101",
+      "service": "Circulation",
+      "size": "DN25",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT05",
+      "from": "WD-101",
+      "to": "EV-101",
+      "service": "Water feed",
+      "size": "DN25",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT06",
+      "from": "EV-101",
+      "to": "TK-101",
+      "service": "Gravity return",
+      "size": "DN32",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    },
+    {
+      "line_id": "WT07",
+      "from": "TK-101",
+      "to": "DV-101",
+      "service": "Drain/purge",
+      "size": "DN25",
+      "route_status": "TO_ROUTE_BY_SIMULATOR",
+      "geometry": null
+    }
+  ],
+  "requirements": {
+    "equipment_register": "../02-Equipment.csv",
+    "line_schedule": "../04-Line-Schedule.csv",
+    "drawing_register": "../10-Drawing-Register.csv",
+    "clearance_mm": {
+      "front": 800,
+      "right": 800,
+      "rear": 500
+    },
+    "geometry_note": "visual proxy geometry, not OEM solids; tube OD38 is a virtual display choice; tank wall proxy exaggerated for visibility; frame members overlap at joints; piping routes not modeled"
+  }
+}

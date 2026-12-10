@@ -1,0 +1,88 @@
+Tag,Discipline,Item,Brand,Selected_model_or_virtual_spec,Qty,Unit,Internal_SIM_ID,Identity_basis,Parent_scope,Drawing_reference
+EV-101,ME,Tube evaporator,ReBith design / certified vessel fabricator,TIM1000-EV-26,1,set,TIM-SIM-EV-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-GA-001
+CT-101,ME,Cutter and guard,ReBith design / specialist fabricator,TIM1000-CT-01,1,set,TIM-SIM-CT-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-GA-001
+M-104,ME,Cutter gearmotor,SEW-EURODRIVE,R/DRN 0.37kW | virtual 60 rpm output | 45 Nm modeled usable torque,1,set,TIM-SIM-M-104,VIRTUAL_INTERFACE,CT-101 package; confirm inclusion,TIM1000-GA-001
+TK-101,ME,Water tank,Local SS fabricator,TIM1000-TK-01,1,set,TIM-SIM-TK-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-GA-001
+CH-101,ME,Discharge chute,Local SS fabricator,TIM1000-CH-01,1,set,TIM-SIM-CH-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-GA-001
+FR-101,ME,Frame and supports,Local steel fabricator,SHS50x50x3 concept,1,set,TIM-SIM-FR-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-GA-001
+ME-01,ME,Fasteners,Bossard,A2-70 fastener pack | M8/M10/M12 virtual,1,lot,TIM-SIM-ME-01,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-GA-001
+ME-02,ME,Primer/topcoat,Jotun,Jotamastic 87 / Hardtop XP coating package,1,lot,TIM-SIM-ME-02,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-GA-001
+CP-101,RF,Compressor,BITZER,4CES-6Y-40S | 400V | 32.48 m3/h,1,unit,TIM-SIM-CP-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+CP-101A,RF,Motor protection,BITZER,SE-B3,1,unit,TIM-SIM-CP-101A,CATALOG_REFERENCE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CP-101B,RF,Oil,BITZER,BSE32,1,fill,TIM-SIM-CP-101B,CATALOG_REFERENCE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CP-101C,RF,Crankcase heater,BITZER,PTC heater package | 230VAC virtual interface,1,unit,TIM-SIM-CP-101C,VIRTUAL_INTERFACE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CP-101D,RF,Oil level monitor,BITZER,OLC-K1,1,unit,TIM-SIM-CP-101D,CATALOG_REFERENCE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CP-101E,RF,Discharge temperature sensor,BITZER,OEM discharge sensor package | binary trip interface,1,unit,TIM-SIM-CP-101E,VIRTUAL_INTERFACE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CP-101F,RF,Suction/discharge shutoffs and dampers,BITZER,Factory set,1,set,TIM-SIM-CP-101F,CATALOG_REFERENCE,CP-101 package; confirm inclusion,TIM1000-RF-001
+CD-101,RF,Air cooled condenser,LU-VE,SHVN 38/1,1,set,TIM-SIM-CD-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-RF-001
+FN-101,RF,Condenser fan and guard,ebm-papst,4 x 350mm axial | aggregate 720W | virtual 230VAC,4,unit,TIM-SIM-FN-101,VIRTUAL_INTERFACE,CD-101 included,TIM1000-RF-001
+RC-101,RF,Liquid receiver,HENRY Technologies,Horizontal receiver | 12 L virtual volume,1,unit,TIM-SIM-RC-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+AC-101,RF,Suction accumulator,HENRY Technologies,Vertical accumulator | 8 L virtual volume,1,unit,TIM-SIM-AC-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+OS-101,RF,Oil separator,HENRY Technologies,Helical separator | DN22 interface model,1,unit,TIM-SIM-OS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+FD-101,RF,Liquid filter drier,Danfoss,DML 164S 023Z5067,1,unit,TIM-SIM-FD-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-RF-001
+SG-101,RF,Sight glass,Danfoss,SGN 12s 014-0183,1,unit,TIM-SIM-SG-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-RF-001
+SV-101,RF,Liquid solenoid,Danfoss,EVR 10 NC | 1/2 inch | 24VDC coil model,1,unit,TIM-SIM-SV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+XV-101,RF,Expansion valve,Danfoss,TE5 R404A | external equalizer | orifice 02 virtual,1,set,TIM-SIM-XV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+HG-101,RF,Harvest solenoid,Danfoss,EVR hot-gas NC | 24VDC virtual actuator,1,unit,TIM-SIM-HG-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+HG-102,RF,Harvest pressure control,Danfoss,KVP evaporator-pressure regulator functional model,1,set,TIM-SIM-HG-102,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+CV-101,RF,Check valve,Danfoss,NRV 12s functional model,1,set,TIM-SIM-CV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+ST-101,RF,Strainer,Danfoss,FIA strainer functional model,1,set,TIM-SIM-ST-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PSH-101,RF,High pressure cutout,Danfoss,KP5 manual-reset binary model,1,unit,TIM-SIM-PSH-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PSL-101,RF,Low pressure cutout,Danfoss,KP1 binary model,1,unit,TIM-SIM-PSL-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PT-101,RF,High pressure transmitter,Danfoss,AKS33 4-20mA | 0-40 barg display model,1,unit,TIM-SIM-PT-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PT-102,RF,Low pressure transmitter,Danfoss,AKS33 4-20mA | -1 to 15 barg display model,1,unit,TIM-SIM-PT-102,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PI-101,RF,Discharge gauge,WIKA,213.53 | 0-40 barg dial,1,unit,TIM-SIM-PI-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PI-102,RF,Suction gauge,WIKA,213.53 | -1 to 15 barg dial,1,unit,TIM-SIM-PI-102,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PI-103,RF,Receiver gauge,WIKA,213.53 | 0-40 barg dial,1,unit,TIM-SIM-PI-103,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+PSV-101,RF,Pressure relief,HENRY Technologies,Certified relief functional block | trip/relief event model,1,set,TIM-SIM-PSV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-ACC,RF,Service ports and valves,Danfoss,GBC service valve set | 6 points,1,lot,TIM-SIM-RF-ACC,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-TUBE,RF,ACR tube and fittings,Mueller Industries,Streamline ACR | virtual pipe schedule,1,lot,TIM-SIM-RF-TUBE,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-INS,RF,Insulation,Armacell,AF/ArmaFlex 19mm model,1,lot,TIM-SIM-RF-INS,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-FLEX,RF,Vibration absorber,Sporlan,Vibration eliminator pair | suction/discharge interfaces,1,set,TIM-SIM-RF-FLEX,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-BRAZE,RF,Brazing alloy,Harris,Stay-Silv consumable pack,1,lot,TIM-SIM-RF-BRAZE,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+RF-GAS,RF,Refrigerant,Chemours,Freon R404A | virtual inventory 10 kg (not charge instruction),1,lot,TIM-SIM-RF-GAS,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+WP-101,WT,Water pump,Grundfos,CM3-2 A-R-I-E-AQQE 96961023,1,unit,TIM-SIM-WP-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-PL-001
+WD-101,WT,Distributor,Local SS fabricator,TIM1000-WD-01,1,set,TIM-SIM-WD-101,CUSTOM_VIRTUAL,Separate or grouped in budget,TIM1000-PL-001
+WV-101,WT,Makeup valve,Burkert,Type 6213 DN15 NC 24VDC model,1,unit,TIM-SIM-WV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+LS-101,WT,Low level switch,Endress+Hauser,FTL31 PNP 24VDC,1,unit,TIM-SIM-LS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+LS-102,WT,High level switch,Endress+Hauser,FTL31 PNP 24VDC,1,unit,TIM-SIM-LS-102,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+FS-101,WT,Flow proof,ifm,SI series PNP 24VDC,1,unit,TIM-SIM-FS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+WT-PIPE,WT,Water piping and fitting,Alfa Laval,Sanitary DN15/25/32 SS304,1,lot,TIM-SIM-WT-PIPE,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+DV-101,WT,Drain valve,Alfa Laval,LKB DN25 model,1,unit,TIM-SIM-DV-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+WT-BFP,WT,Backflow/air gap,Watts,Air-gap inlet assembly model,1,set,TIM-SIM-WT-BFP,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+WT-STR,WT,Water inlet strainer,Alfa Laval,DN15 sanitary strainer model,1,unit,TIM-SIM-WT-STR,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+PLC-101,EL,PLC,Schneider Electric,TM221CE40T,1,unit,TIM-SIM-PLC-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-EL-003
+AI-101,EL,Analog module,Schneider Electric,TM3AI4,2,unit,TIM-SIM-AI-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-EL-003
+HMI-101,EL,HMI,Schneider Electric,HMIST6400,1,unit,TIM-SIM-HMI-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-EL-003
+PS-101,EL,Power supply,Schneider Electric,ABL8RPS24100,1,unit,TIM-SIM-PS-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-EL-003
+SR-101,EL,Safety relay,Schneider Electric,XPSUAF13AP,1,unit,TIM-SIM-SR-101,CATALOG_REFERENCE,Separate or grouped in budget,TIM1000-EL-003
+PN-101,EL,Enclosure,Schneider Electric,Spacial 800H x600W x300D IP55 model,1,unit,TIM-SIM-PN-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+Q0,EL,Main isolator,Schneider Electric,TeSys Vario 40A class model,1,unit,TIM-SIM-Q0,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+QF0,EL,Main protection,Schneider Electric,ComPacT 3P 32A class model,1,unit,TIM-SIM-QF0,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+QF101,EL,Compressor motor protection,Schneider Electric,GV3 compressor 17.7A load class model,1,unit,TIM-SIM-QF101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+QF102-104,EL,Other motor protection,Schneider Electric,GV2 auxiliary motor branch models,3,unit,TIM-SIM-QF102-104,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+KM-101,EL,Compressor contactor,Schneider Electric,LC1D25BD 24VDC coil model,1,unit,TIM-SIM-KM-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+KM-102-104,EL,Motor contactor,Schneider Electric,LC1D09BD 24VDC coil model,3,unit,TIM-SIM-KM-102-104,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+KS-101,EL,Safety contactors,Schneider Electric,TeSys Deca redundant feedback contactor pair model,1,set,TIM-SIM-KS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+QF-AUX,EL,Auxiliary protection,Schneider Electric,Acti9 auxiliary branch protection set,1,set,TIM-SIM-QF-AUX,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+ES-101,EL,Emergency stop,Schneider Electric,Harmony XB5 dual-channel latching model,1,set,TIM-SIM-ES-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+GS-101,EL,Guard interlock,Schneider Electric,Preventa XCS dual-channel guard model,1,set,TIM-SIM-GS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+PB-101-103,EL,Start stop reset,Schneider Electric,XB5 green start/red stop/blue reset,3,unit,TIM-SIM-PB-101-103,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+HL-101-103,EL,Pilot lamps,Schneider Electric,XB5 green/red/amber 24VDC,3,unit,TIM-SIM-HL-101-103,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+RY-101,EL,Interface relays,Schneider Electric,RXM 24VDC relay and socket set,1,lot,TIM-SIM-RY-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+TT-101,EL,Evaporator temperature,WIKA,Pt100 + T32 4-20mA | -30 to 30C model,1,set,TIM-SIM-TT-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+TT-102,EL,Discharge temperature,WIKA,Pt100 + T32 4-20mA | 0 to 150C model,1,set,TIM-SIM-TT-102,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+BS-101,EL,Bin full sensor,ifm,O5 PNP photoelectric model,1,unit,TIM-SIM-BS-101,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+X0-X9,EL,Terminal blocks,Weidmuller,A-series terminals and PE set,1,lot,TIM-SIM-X0-X9,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-DUCT,EL,Wiring duct and DIN rail,Schneider Electric,DIN rail 35mm and wiring duct set,1,lot,TIM-SIM-EL-DUCT,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-CAB,EL,Power/control cable,Supreme Cable,Supreme industrial power/control cable schedule,1,lot,TIM-SIM-EL-CAB,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-ANALOG,EL,Shielded signal cable,LAPP,UNITRONIC shielded pair set,1,lot,TIM-SIM-EL-ANALOG,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-GLAND,EL,Cable gland,LAPP,SKINTOP M16/M20/M25 kit,1,lot,TIM-SIM-EL-GLAND,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-FERR,EL,Ferrules and labels,Weidmuller,MultiMark and insulated ferrule kit,1,lot,TIM-SIM-EL-FERR,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-NET,EL,Industrial Ethernet,Schneider Electric,Industrial Cat5e 2m patch lead,1,set,TIM-SIM-EL-NET,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-PE,EL,PE and bonding,Weidmuller,PE bonding kit,1,lot,TIM-SIM-EL-PE,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+EL-VENT,EL,Panel cooling,Schneider Electric,ClimaSys filter fan model 100m3/h,1,set,TIM-SIM-EL-VENT,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+RF-DETECT,RF,Refrigerant detection/ventilation,Danfoss,GD series binary alarm + ventilation model,1,lot,TIM-SIM-RF-DETECT,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-RF-001
+WT-CLEAN,WT,Sanitary cleaning access and sample point,Alfa Laval,SS304 sample/cleaning fitting set,1,lot,TIM-SIM-WT-CLEAN,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
+EL-EDM,EL,Safety feedback accessories,Schneider Electric,Mirror-contact auxiliary feedback pair,1,lot,TIM-SIM-EL-EDM,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-EL-003
+WT-REG,WT,Water flow regulation and pressure indication,Grundfos / WIKA,DN25 flow regulation and gauge assembly,1,lot,TIM-SIM-WT-REG,VIRTUAL_INTERFACE,Separate or grouped in budget,TIM1000-PL-001
